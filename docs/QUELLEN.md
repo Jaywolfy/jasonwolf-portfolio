@@ -14,10 +14,11 @@ Woher jede Angabe auf der Website stammt und wie sie zuletzt geprüft wurde. Sta
 
 ## Nachweise
 
-Alle 15 Nachweise sind auf der Seite einzeln verlinkt.
+Alle 17 Nachweise sind auf der Seite einzeln verlinkt.
 
 | Nachweise | Quelle |
 | --- | --- |
+| 2 SAP-Zertifikate (Introducing Joule Studio, Getting Started with SAP) | Abzeichen von SAP Learning vom 06.12.2026, jeweils unter „Nachweis ansehen“ verlinkt (`badger.learning.sap.com/verify/…`) |
 | 8 Cisco-Zertifikate | Credly-Abzeichen, jeweils unter „Nachweis ansehen“ verlinkt (`credly.com/badges/…`) |
 | 6 Job-Simulationen (J.P. Morgan, Goldman Sachs, Commonwealth Bank, Datacom) | Abschlusszertifikate von Forage als PDF, jeweils verlinkt (`theforage.com/completion-certificates/…`) |
 | Europe101 Leadership Program | Common Purpose. Kein öffentlicher Link vorhanden, deshalb ohne Verweis aufgeführt. |

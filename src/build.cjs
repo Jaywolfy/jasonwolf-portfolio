@@ -28,8 +28,8 @@ function fix(L, d) {
   t.chartAria = de ? 'Stufendiagramm des Werdegangs von 2022 bis heute. Die Stationen stehen ausführlich im Abschnitt Werdegang.' : 'Step chart of my career from 2022 to today. The milestones are described in detail in the Experience section.';
   t.today = de ? 'heute' : 'today';
   t.certsLead = de
-    ? 'Jeder Nachweis ist verlinkt: Cisco-Zertifikate über Credly, Job-Simulationen über Forage. Job-Simulationen sind Online-Programme der genannten Unternehmen und als solche gekennzeichnet.'
-    : 'Every credential is linked: Cisco certificates via Credly, job simulations via Forage. Job simulations are online programs by the companies named and are labeled as such.';
+    ? 'Jeder Nachweis ist verlinkt: SAP-Zertifikate über SAP Learning, Cisco-Zertifikate über Credly, Job-Simulationen über Forage. Job-Simulationen sind Online-Programme der genannten Unternehmen und als solche gekennzeichnet.'
+    : 'Every credential is linked: SAP certificates via SAP Learning, Cisco certificates via Credly, job simulations via Forage. Job simulations are online programs by the companies named and are labeled as such.';
   t.verify = de ? 'Nachweis ansehen' : 'View credential';
   t.newTab = de ? '(öffnet in neuem Tab)' : '(opens in a new tab)';
   t.lblCvValue = de ? 'PDF herunterladen' : 'Download PDF';
@@ -73,8 +73,9 @@ function fix(L, d) {
   for (const c of d.certs) {
     if (c.title === 'Greenhouse Gas Accounting for IT') c.title = 'Introduction to Greenhouse Gas Accounting for IT';
   }
-  // Die ersten sechs stehen in der eingeklappten Ansicht; der Rest folgt nach Datum.
-  const featured = ['Junior Cybersecurity Analyst Career Path', 'Cyber Threat Management', 'Networking Basics', 'Introduction to Cybersecurity Job Simulation', 'Investment Banking Job Simulation', 'Internal Audit Job Simulation'];
+  // Die ersten sechs stehen in der eingeklappten Ansicht: die neuesten zuerst, dann je zwei aus Finance und Cybersecurity
+  // abwechselnd (so zeigt auch die mobile Ansicht mit vier Karten einen Finance-Nachweis); der Rest folgt nach Datum.
+  const featured = ['Introducing Joule Studio', 'Getting Started with SAP', 'Investment Banking Job Simulation', 'Junior Cybersecurity Analyst Career Path', 'Internal Audit Job Simulation', 'Cyber Threat Management'];
   const rank = c => { const i = featured.indexOf(c.title); return i < 0 ? featured.length : i; };
   d.certs.sort((a, b) => rank(a) - rank(b) || monthIndex(b.date) - monthIndex(a.date));
   t.showAll = de ? `Alle ${d.certs.length} Nachweise anzeigen` : `Show all ${d.certs.length} credentials`;
@@ -386,11 +387,11 @@ function home(L, d) {
   </div>
   <div class="filters" role="group" aria-label="${esc(t.filterAria)}">
     <button type="button" data-filter="all" aria-pressed="true">${esc(t.filterAll)} <span>${d.certs.length}</span></button>
-    ${cats.map(c => `<button type="button" data-filter="${c}" aria-pressed="false">${c} <span>${count(c)}</span></button>`).join('\n    ')}
+    ${cats.map(c => `<button type="button" data-filter="${esc(c)}" aria-pressed="false">${esc(c)} <span>${count(c)}</span></button>`).join('\n    ')}
   </div>
   <ul class="cert-grid is-collapsed" id="cert-grid">
-    ${d.certs.map(c => `<li class="cert" data-cat="${c.category}">
-      <p class="cert-top"><span class="cert-cat">${c.category}</span><span class="mono">${c.date}</span></p>
+    ${d.certs.map(c => `<li class="cert" data-cat="${esc(c.category)}">
+      <p class="cert-top"><span class="cert-cat">${esc(c.category)}</span><span class="mono">${c.date}</span></p>
       <h3>${esc(c.title)}</h3>
       <p class="cert-desc">${esc(c.desc)}</p>
       <p class="cert-foot"><span>${esc(c.issuer)}</span>${c.url ? `<a href="${c.url}" target="_blank" rel="noopener noreferrer">${esc(t.verify)}<span class="sr"> – ${esc(c.title)} ${t.newTab}</span></a>` : ''}</p>

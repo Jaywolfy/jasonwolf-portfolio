@@ -21,7 +21,7 @@
       "cvFile": "Lebenslauf Jason Thomas Wolf.pdf",
       "stat1v": "3+ Jahre",
       "stat1l": "Berufserfahrung in der IT",
-      "stat2v": "15 Zertifikate",
+      "stat2v": "17 Zertifikate",
       "stat2l": "Cisco · Forage · Common Purpose",
       "stat3l": "B.Sc. Informatik seit WS 2026/27",
       "sec01": "01 — LEISTUNGEN",
@@ -44,8 +44,8 @@
       "projectLink": "Auf GitHub ansehen ↗",
       "projectLinkAria": "auf GitHub ansehen (öffnet in neuem Tab)",
       "expTitle": "Erfahrung & Bildung",
-      "certsTitle": "15 Nachweise, sechs Bereiche.",
-      "certsLead": "Zertifikate von Cisco, J.P. Morgan, Goldman Sachs, Commonwealth Bank, Datacom und Common Purpose. Cisco-Zertifikate sind über Credly verifizierbar; Job-Simulationen (Forage) sind transparent als solche gekennzeichnet.",
+      "certsTitle": "17 Nachweise, sieben Bereiche.",
+      "certsLead": "Zertifikate von SAP, Cisco, J.P. Morgan, Goldman Sachs, Commonwealth Bank, Datacom und Common Purpose. Cisco-Zertifikate sind über Credly verifizierbar; Job-Simulationen (Forage) sind transparent als solche gekennzeichnet.",
       "verify": "Verifizieren ↗",
       "verifyAria": "auf Credly verifizieren (öffnet in neuem Tab)",
       "faqTitle": "Häufige Fragen.",
@@ -314,6 +314,26 @@
     ],
     "certs": [
       {
+        "title": "Introducing Joule Studio",
+        "issuer": "SAP",
+        "category": "SAP & Business AI",
+        "date": "12/2026",
+        "url": "https://badger.learning.sap.com/verify/xacav-kisyp-pykap-lakiv-likes",
+        "desc": "Einstieg in Joule Studio und seine Rolle in der SAP Business AI Platform, inklusive Joule Work Agents, n8n-Automatisierungen und dem Umgang mit personenbezogenen Daten beim Einsatz generativer KI.",
+        "linkLabel": "Verifizieren ↗",
+        "linkAria": "Introducing Joule Studio bei SAP Learning verifizieren (öffnet in neuem Tab)"
+      },
+      {
+        "title": "Getting Started with SAP",
+        "issuer": "SAP",
+        "category": "SAP & Business AI",
+        "date": "12/2026",
+        "url": "https://badger.learning.sap.com/verify/xymog-socab-kodyv-byfen-cukup",
+        "desc": "Grundlagen zu SAP als ERP-Software, Software as a Service und SAP Business AI sowie dazu, welche Geschäftsprozesse auf SAP laufen und welchen SAP-Produkten sie zugeordnet sind.",
+        "linkLabel": "Verifizieren ↗",
+        "linkAria": "Getting Started with SAP bei SAP Learning verifizieren (öffnet in neuem Tab)"
+      },
+      {
         "title": "Junior Cybersecurity Analyst Career Path",
         "issuer": "Cisco",
         "category": "Cybersecurity",
@@ -479,7 +499,7 @@
       },
       {
         "q": "Welche Zertifikate hat Jason Thomas Wolf?",
-        "a": "15 Zertifikate, darunter der Cisco Junior Cybersecurity Analyst Career Path, Cyber Threat Management, Networking Basics und Computer Hardware Basics sowie Job-Simulationen (Forage) von J.P. Morgan, Goldman Sachs, Commonwealth Bank und Datacom und das Europe101 Leadership Program von Common Purpose."
+        "a": "17 Zertifikate, darunter Introducing Joule Studio und Getting Started with SAP von SAP, der Cisco Junior Cybersecurity Analyst Career Path, Cyber Threat Management, Networking Basics und Computer Hardware Basics sowie Job-Simulationen (Forage) von J.P. Morgan, Goldman Sachs, Commonwealth Bank und Datacom und das Europe101 Leadership Program von Common Purpose."
       },
       {
         "q": "Welche technischen Kompetenzen hat Jason Wolf?",
@@ -526,7 +546,7 @@
       "cvFile": "Resume Jason Thomas Wolf.pdf",
       "stat1v": "3+ years",
       "stat1l": "Professional IT experience",
-      "stat2v": "15 certificates",
+      "stat2v": "17 certificates",
       "stat2l": "Cisco · Forage · Common Purpose",
       "stat3l": "B.Sc. Computer Science since winter term 2026/27",
       "sec01": "01 — SERVICES",
@@ -549,8 +569,8 @@
       "projectLink": "View on GitHub ↗",
       "projectLinkAria": "view on GitHub (opens in a new tab)",
       "expTitle": "Experience & education",
-      "certsTitle": "15 credentials, six fields.",
-      "certsLead": "Certificates from Cisco, J.P. Morgan, Goldman Sachs, Commonwealth Bank, Datacom and Common Purpose. Cisco certificates can be verified via Credly; job simulations (Forage) are transparently labeled as such.",
+      "certsTitle": "17 credentials, seven fields.",
+      "certsLead": "Certificates from SAP, Cisco, J.P. Morgan, Goldman Sachs, Commonwealth Bank, Datacom and Common Purpose. Cisco certificates can be verified via Credly; job simulations (Forage) are transparently labeled as such.",
       "verify": "Verify ↗",
       "verifyAria": "verify on Credly (opens in a new tab)",
       "faqTitle": "Frequently asked questions.",
@@ -819,6 +839,26 @@
     ],
     "certs": [
       {
+        "title": "Introducing Joule Studio",
+        "issuer": "SAP",
+        "category": "SAP & Business AI",
+        "date": "12/2026",
+        "url": "https://badger.learning.sap.com/verify/xacav-kisyp-pykap-lakiv-likes",
+        "desc": "Introduction to Joule Studio and its place in the SAP Business AI Platform, covering Joule Work Agents, n8n automations and handling personal data when working with generative AI.",
+        "linkLabel": "Verify ↗",
+        "linkAria": "Introducing Joule Studio verify on SAP Learning (opens in a new tab)"
+      },
+      {
+        "title": "Getting Started with SAP",
+        "issuer": "SAP",
+        "category": "SAP & Business AI",
+        "date": "12/2026",
+        "url": "https://badger.learning.sap.com/verify/xymog-socab-kodyv-byfen-cukup",
+        "desc": "Fundamentals of SAP as ERP software, software as a service and SAP Business AI, and which business processes run on SAP and which SAP products they map to.",
+        "linkLabel": "Verify ↗",
+        "linkAria": "Getting Started with SAP verify on SAP Learning (opens in a new tab)"
+      },
+      {
         "title": "Junior Cybersecurity Analyst Career Path",
         "issuer": "Cisco",
         "category": "Cybersecurity",
@@ -984,7 +1024,7 @@
       },
       {
         "q": "What certificates does Jason Thomas Wolf hold?",
-        "a": "15 certificates, including the Cisco Junior Cybersecurity Analyst Career Path, Cyber Threat Management, Networking Basics and Computer Hardware Basics, as well as job simulations (Forage) from J.P. Morgan, Goldman Sachs, Commonwealth Bank and Datacom and the Europe101 Leadership Program from Common Purpose."
+        "a": "17 certificates, including Introducing Joule Studio and Getting Started with SAP from SAP, the Cisco Junior Cybersecurity Analyst Career Path, Cyber Threat Management, Networking Basics and Computer Hardware Basics, as well as job simulations (Forage) from J.P. Morgan, Goldman Sachs, Commonwealth Bank and Datacom and the Europe101 Leadership Program from Common Purpose."
       },
       {
         "q": "What technical skills does Jason Wolf have?",
@@ -1150,6 +1190,26 @@
           "en"
         ],
         "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Introducing Joule Studio",
+            "credentialCategory": "Certificate",
+            "url": "https://badger.learning.sap.com/verify/xacav-kisyp-pykap-lakiv-likes",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "SAP"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Getting Started with SAP",
+            "credentialCategory": "Certificate",
+            "url": "https://badger.learning.sap.com/verify/xymog-socab-kodyv-byfen-cukup",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "SAP"
+            }
+          },
           {
             "@type": "EducationalOccupationalCredential",
             "name": "Junior Cybersecurity Analyst Career Path",
